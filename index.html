@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hongqi HS5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Шапка -->
+    <header class="header container fade-in" id="header">
+        <div class="logo">
+            <img src="img/logo.png" alt="Hongqi Logo">
+        </div>
+        <nav class="nav">
+            <a href="#" class="nav-link">Модели</a>
+            <a href="#" class="nav-link">Автомобили в наличии</a>
+            <a href="#" class="nav-link">Покупателям</a>
+            <a href="#" class="nav-link">Владельцам</a>
+            <a href="#" class="nav-link">Дилеры</a>
+            <a href="#" class="nav-link">О бренде</a>
+        </nav>
+        <div class="header-actions">
+            <!-- Кнопка "Тест-драйв" -->
+            <button class="btn-header-test">Тест-драйв</button>
+            <div class="header-icons">
+                <img src="img/s1.svg" alt="Сравнение" class="icon">
+                <img src="img/s2.svg" alt="Избранное" class="icon">
+                <div class="burger-menu">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- БЛОК 1: Главный экран -->
+        <section class="hero-block fade-in">
+            <div class="video-bg-container">
+                <video src="video.mp4" autoplay loop muted playsinline class="video-bg"></video>
+            </div>
+            <div class="container hero-content text-left">
+                <div class="hero-text-group">
+                    <h1 class="hero-title slide-up">HONGQI HS5</h1>
+
+                    <div class="price-info slide-up">
+                        <div class="price-line">
+                            от 4 100 000 ₽
+                            <svg class="info-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#d3b07c" stroke-width="1.5" />
+                                <path d="M12 16v-5M12 8h.01" stroke="#d3b07c" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="credit-line">
+                            в кредит от 0,01 %
+                            <svg class="info-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#d3b07c" stroke-width="1.5" />
+                                <path d="M12 16v-5M12 8h.01" stroke="#d3b07c" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-buttons slide-up">
+                    <button class="btn-primary">ОСТАВИТЬ ЗАЯВКУ</button>
+                    <button class="btn-secondary">ТЕСТ-ДРАЙВ</button>
+                </div>
+            </div>
+
+            <div class="scroll-down-icon">
+                <svg width="24" height="40" viewBox="0 0 24 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1" y="1" width="22" height="38" rx="11" stroke="#d3b07c" stroke-width="1.5" />
+                    <line x1="12" y1="8" x2="12" y2="16" stroke="#d3b07c" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- БЛОК 2: Информационный блок с видео -->
+        <section class="info-block container section-gap">
+            <div class="info-content fade-in slide-up text-left">
+                <h2 class="section-title">HONGQI HS5</h2>
+                <h3 class="section-subtitle">
+                    — ПРЕМИАЛЬНЫЙ КРОССОВЕР ДЛЯ ЛЮДЕЙ, СТРЕМЯЩИХСЯ<br>
+                    ПОДЧЕРКНУТЬ СВОЮ ИНДИВИДУАЛЬНОСТЬ И СТАТУС.
+                    ВПЕЧАТЛЯЕТ СО ВСЕХ СТОРОН
+                </h3>
+                <p class="section-desc">
+                    Исключительный баланс между<br>
+                    превосходной надежностью<br>
+                    и комфортом
+                </p>
+            </div>
+            <div class="info-video fade-in slide-up">
+                <video src="video2.mp4" autoplay loop muted playsinline></video>
+            </div>
+        </section>
+
+        <!-- БЛОК 3: Интерактивный обзор 360 -->
+        <section class="view-360-block section-gap fade-in">
+            <div class="view-360-container">
+                <div class="view-360-header slide-up text-left w-100">
+                    <h2 class="section-title text-white mb-20">ОБЗОР 360</h2>
+                    <div class="tabs">
+                        <button class="tab-btn active">Экстерьер</button>
+                        <button class="tab-btn">Интерьер</button>
+                    </div>
+                </div>
+
+                <div class="view-360-content slide-up">
+                    <div class="car-360-wrapper" id="car-360-wrapper">
+                        <!-- Индикатор свайпа/драга (стрелка влево как в дизайне) -->
+                        <div class="drag-hint-icon">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                            
+                                <path d="M28 16L18 24L28 32" stroke="black" stroke-width="4" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <img src="360/1.webp" alt="Hongqi 360" id="car-360-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
